@@ -148,7 +148,7 @@ class VoiceModelStore(context: Context) {
         private const val NAME_FILE = "black-glass-model.txt"
 
         /** Ті самі моделі Vosk, що й у клавіатурі Offlingo, — одне місце для всіх проєктів. */
-        private const val RELEASE = "https://github.com/install-pixel/install-pixell/releases/download/keyboard-models"
+        private const val RELEASE = "https://github.com/install-pixel/offkey/releases/download/keyboard-models"
 
         private val files = mapOf(
             VoiceLanguages.UKRAINIAN to "vosk-model-small-uk-v3-small.zip",
